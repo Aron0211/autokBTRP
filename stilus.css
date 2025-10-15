@@ -59,25 +59,89 @@ article{
     grid-area: ar;
     display: grid;
     grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+article h2{
+     color:  rgb(67, 87, 67);
 }
 
 article img{
     max-width: 100%;
+    border-radius: 5px;
+    border: 2px solid rgb(199, 192, 192);
+    padding: 10px;
+}
+
+.benz{
+    border-radius: 5px;
+    text-align: justify;
+    border: 2px solid rgb(199, 192, 192);
+    padding: 10px;
+    
+}
+
+.ford{
+
+    border-radius: 5px;
+    text-align: justify;
+    border: 2px solid rgb(199, 192, 192);
+    padding: 10px;
 }
 
 aside{
-
     grid-area: as;
+    display: grid;
+
 }
 
 aside img{
     max-width: 100%;
     margin: auto;
+    border: 2px solid rgb(199, 192, 192);
+    border-radius: 10px;
+    padding: 10px;
 }
 
 
 
 footer{
     grid-area: f;
+    color:  rgb(90, 128, 90);
 }
 
+
+@media screen and (max-width:600px){
+    body{
+        width: 100%;
+    }
+
+main{
+
+    display: grid;
+    grid-template-columns:  1fr;
+    grid-template-areas: 
+        "h "
+        "n "
+        "ar"
+        "as"
+        "f";
+
+}
+
+nav a{
+    display: grid;
+    grid-template-columns: 100px 100px;
+}
+
+nav a{
+    padding: 10px;
+    margin: 5px;
+}
+
+nav a:hover{
+    background-color: rgb(169, 201, 169);
+    color:  rgb(67, 87, 67);
+    padding: 2px;
+    border-radius: 5px;
+}
+}
